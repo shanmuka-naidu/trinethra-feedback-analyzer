@@ -1,0 +1,20 @@
+{
+  "name": "trinethra-feedback-analyzer",
+  "version": "1.0.0",
+  "description": "Trinethra - a feedback analyzer that uses a local LLM (Ollama) to score KPIs, split Layer 1 (surface) vs Layer 2 (deep) sentiment, and flag supervisor rating bias.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["feedback", "analyzer", "ollama", "llm", "express"],
+  "author": "Chinnala Shanmukanaidu",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0"
+  }
+}

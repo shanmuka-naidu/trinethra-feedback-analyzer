@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trinethra — Feedback Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Trinethra</h1>
+    <p class="subtitle">AI-assisted performance feedback analysis</p>
+  </header>
+
+  <main>
+    <section class="card" id="form-section">
+      <h2>Submit Feedback</h2>
+      <form id="feedback-form">
+        <label>Employee Name
+          <input type="text" id="employeeName" required placeholder="e.g. Ananya Rao" />
+        </label>
+        <label>Supervisor Name
+          <input type="text" id="supervisorName" required placeholder="e.g. Ramesh K" />
+        </label>
+        <label>Feedback Text
+          <textarea id="feedbackText" rows="6" required placeholder="Paste or write the raw performance feedback here..."></textarea>
+        </label>
+        <button type="submit" id="submit-btn">Analyze Feedback</button>
+      </form>
+      <p id="status" class="status"></p>
+    </section>
+
+    <section class="card" id="result-section" hidden>
+      <h2>Analysis Result</h2>
+
+      <div class="sentiment-row">
+        <div class="sentiment-box">
+          <span class="label">Layer 1 — Surface Sentiment</span>
+          <span id="layer1" class="pill"></span>
+        </div>
+        <div class="sentiment-box">
+          <span class="label">Layer 2 — Deep Sentiment</span>
+          <span id="layer2" class="pill"></span>
+        </div>
+      </div>
+      <p id="layer2-reasoning" class="reasoning"></p>
+
+      <h3>KPI Scores</h3>
+      <div id="kpi-bars"></div>
+
+      <h3>Gaps Noted</h3>
+      <ul id="gaps"></ul>
+
+      <h3>Summary</h3>
+      <p id="summary"></p>
+
+      <h3>Supervisor Bias Check</h3>
+      <div id="bias-box" class="bias-box"></div>
+    </section>
+
+    <section class="card" id="history-section">
+      <h2>Past Reviews</h2>
+      <div id="history-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
